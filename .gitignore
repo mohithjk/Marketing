@@ -12,4 +12,3 @@ product_data.json
 
 # Ignore environment variables (Keep your API keys safe!)
 .env
-"
